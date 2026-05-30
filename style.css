@@ -1,0 +1,158 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif; 
+    background: rgb(9, 9, 35);
+    background-attachment: fixed;
+    color: white;
+}
+
+
+.page-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 40px;
+}
+
+
+.gallery-frame {
+    position: relative; 
+    width: 100%;
+    max-width: 1200px;
+    background-color: #140826;
+    border: 1px solid #2d144d;
+    border-radius: 20px;
+    padding: 40px;
+}
+
+
+.gallery-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.gallery-title {
+    font-size: 28px;
+    margin: 0;
+    font-weight: bold;
+}
+
+.see-all {
+    color: #b39ddb;
+    text-decoration: none;
+    font-size: 14px;
+}
+.see-all:hover {
+    text-decoration: underline;
+}
+
+
+.gallery-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between; 
+}
+
+
+.card {
+    display: flex;
+    flex-direction: column;
+    width: 23%; 
+    background-color: #1e0d36;
+    border: 1px solid #3c1e63;
+    border-radius: 18px;
+    padding: 15px;
+    margin-bottom: 24px;
+    box-sizing: border-box; 
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px); 
+    border-color: #7c4dff;
+}
+
+
+.card-img-wrapper {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 14px;
+    margin-bottom: 12px;
+}
+
+.card-img {
+    width: 100%;
+    display: block;
+}
+
+
+.card-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.card-title {
+    font-size: 15px;
+    margin: 0;
+}
+
+.card-likes {
+    display: flex;
+    align-items: center;
+}
+
+.likes-count {
+    font-size: 12px;
+    color: #cccccc;
+    margin-right: 5px;
+}
+
+.heart-icon {
+    fill: none;
+    stroke: #cccccc;
+    stroke-width: 2.5;
+    cursor: pointer;
+}
+
+
+
+.bid-btn {
+    width: 100%;
+    background-color: transparent;
+    border: 1.5px solid #7c4dff;
+    color: white;
+    padding: 10px 0;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+
+
+@media (max-width: 900px) {
+    .card {
+        width: 48%; 
+    }
+}
+
+
+@media (max-width: 600px) {
+    .card {
+        width: 100%; 
+    }
+    .gallery-frame {
+        padding: 20px;
+    }
+    .pin {
+        display: none; 
+    }
+}
